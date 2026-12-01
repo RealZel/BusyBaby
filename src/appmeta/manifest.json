@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "io.github.realzel.busybaby",
+  "name": "BusyBaby",
+  "version": "1.0.0",
+  "api_version": "27.9.0",
+  "description": "Track sleep and awake time with one button.",
+  "author": "RealZel"
+}
